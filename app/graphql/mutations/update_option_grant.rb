@@ -6,11 +6,11 @@ module Mutations
     argument :vested_shares, Integer, required: false
 
     field :option_grant, Types::OptionGrantType, null: true
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(id:, shares: nil, price_cents: nil, vested_shares: nil)
       option_grant = OptionGrant.find_by(id: id)
-      return { option_grant: nil, errors: ['OptionGrant not found'] } unless option_grant
+      return { option_grant: nil, errors: [ "OptionGrant not found" ] } unless option_grant
 
       option_grant.shares = shares if shares
       option_grant.price_cents = price_cents if price_cents
@@ -23,4 +23,4 @@ module Mutations
       end
     end
   end
-end 
+end

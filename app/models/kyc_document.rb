@@ -1,4 +1,4 @@
-require 'active_record/enum'
+require "active_record/enum"
 
 class KycDocument < ApplicationRecord
   belongs_to :stakeholder

@@ -12,4 +12,4 @@ RSpec.describe Stakeholder, type: :model do
     stakeholder = Stakeholder.new(name: nil, email: 'alice@example.com', company: company)
     expect(stakeholder).not_to be_valid
   end
-end 
+end

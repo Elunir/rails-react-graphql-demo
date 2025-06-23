@@ -3,11 +3,11 @@ module Mutations
     argument :id, ID, required: true
 
     field :success, Boolean, null: false
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(id:)
       vesting_event = VestingEvent.find_by(id: id)
-      return { success: false, errors: ['VestingEvent not found'] } unless vesting_event
+      return { success: false, errors: [ "VestingEvent not found" ] } unless vesting_event
       if vesting_event.destroy
         { success: true, errors: [] }
       else
@@ -15,4 +15,4 @@ module Mutations
       end
     end
   end
-end 
+end

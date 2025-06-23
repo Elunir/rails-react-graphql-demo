@@ -7,7 +7,7 @@ module Mutations
     argument :vested_shares, Integer, required: false, default_value: 0
 
     field :option_grant, Types::OptionGrantType, null: true
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(stakeholder_id:, company_id:, shares:, price_cents:, vested_shares: 0)
       option_grant = OptionGrant.new(
@@ -24,4 +24,4 @@ module Mutations
       end
     end
   end
-end 
+end

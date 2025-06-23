@@ -4,7 +4,7 @@ module Types
     field :name, String, null: false
     field :email, String, null: false
     field :company, Types::CompanyType, null: false
-    field :option_grants, [Types::OptionGrantType], null: true
-    field :kyc_documents, [Types::KycDocumentType], null: true
+    field :option_grants, [ Types::OptionGrantType ], null: true
+    field :kyc_documents, [ Types::KycDocumentType ], null: true
   end
-end 
+end

@@ -13,4 +13,4 @@ RSpec.describe OptionGrant, type: :model do
     grant = OptionGrant.new(stakeholder: nil, company: company, shares: 100, price_cents: 1000)
     expect(grant).not_to be_valid
   end
-end 
+end

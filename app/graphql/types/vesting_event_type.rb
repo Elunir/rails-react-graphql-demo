@@ -5,4 +5,4 @@ module Types
     field :shares, Integer, null: false
     field :option_grant, Types::OptionGrantType, null: false
   end
-end 
+end

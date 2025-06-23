@@ -16,4 +16,4 @@ module Types
       Rails.application.routes.url_helpers.rails_blob_url(object.file, only_path: true) if object.file.attached?
     end
   end
-end 
+end

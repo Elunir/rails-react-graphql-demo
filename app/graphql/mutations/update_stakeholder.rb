@@ -5,11 +5,11 @@ module Mutations
     argument :email, String, required: false
 
     field :stakeholder, Types::StakeholderType, null: true
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(id:, name: nil, email: nil)
       stakeholder = Stakeholder.find_by(id: id)
-      return { stakeholder: nil, errors: ['Stakeholder not found'] } unless stakeholder
+      return { stakeholder: nil, errors: [ "Stakeholder not found" ] } unless stakeholder
       stakeholder.name = name if name
       stakeholder.email = email if email
       if stakeholder.save
@@ -19,4 +19,4 @@ module Mutations
       end
     end
   end
-end 
+end

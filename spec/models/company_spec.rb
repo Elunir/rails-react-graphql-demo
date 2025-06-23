@@ -10,4 +10,4 @@ RSpec.describe Company, type: :model do
     company = Company.new(name: nil)
     expect(company).not_to be_valid
   end
-end 
+end

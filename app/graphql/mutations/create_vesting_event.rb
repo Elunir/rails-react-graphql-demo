@@ -5,7 +5,7 @@ module Mutations
     argument :shares, Integer, required: true
 
     field :vesting_event, Types::VestingEventType, null: true
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(option_grant_id:, vested_on:, shares:)
       vesting_event = VestingEvent.new(
@@ -20,4 +20,4 @@ module Mutations
       end
     end
   end
-end 
+end

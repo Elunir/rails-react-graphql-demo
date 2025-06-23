@@ -3,7 +3,7 @@ module Mutations
     argument :name, String, required: true
 
     field :company, Types::CompanyType, null: true
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(name:)
       company = Company.new(name: name)
@@ -14,4 +14,4 @@ module Mutations
       end
     end
   end
-end 
+end

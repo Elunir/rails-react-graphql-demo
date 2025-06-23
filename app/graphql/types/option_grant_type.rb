@@ -6,6 +6,6 @@ module Types
     field :vested_shares, Integer, null: false
     field :stakeholder, Types::StakeholderType, null: false
     field :company, Types::CompanyType, null: false
-    field :vesting_events, [Types::VestingEventType], null: true
+    field :vesting_events, [ Types::VestingEventType ], null: true
   end
-end 
+end

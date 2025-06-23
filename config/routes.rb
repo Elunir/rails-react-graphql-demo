@@ -5,8 +5,8 @@ Rails.application.routes.draw do
   post "/graphql", to: "graphql#execute"
   devise_for :users,
     controllers: {
-      sessions: 'users/sessions',
-      registrations: 'users/registrations'
+      sessions: "users/sessions",
+      registrations: "users/registrations"
     }
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
@@ -22,9 +22,9 @@ Rails.application.routes.draw do
   # root "posts#index"
 
   devise_scope :user do
-    post 'login', to: 'users/sessions#create'
-    delete 'logout', to: 'users/sessions#destroy'
+    post "login", to: "users/sessions#create"
+    delete "logout", to: "users/sessions#destroy"
   end
 
-  post '/ocr/extract', to: 'ocr#extract'
+  post "/ocr/extract", to: "ocr#extract"
 end

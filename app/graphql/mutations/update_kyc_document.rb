@@ -6,11 +6,11 @@ module Mutations
     argument :file, ApolloUploadServer::Upload, required: false
 
     field :kyc_document, Types::KycDocumentType, null: true
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(id:, data: nil, status: nil, file: nil)
       kyc_document = KycDocument.find_by(id: id)
-      return { kyc_document: nil, errors: ['KycDocument not found'] } unless kyc_document
+      return { kyc_document: nil, errors: [ "KycDocument not found" ] } unless kyc_document
       kyc_document.metadata = data if data
       kyc_document.status = status if status
       kyc_document.file.attach(file) if file
@@ -21,4 +21,4 @@ module Mutations
       end
     end
   end
-end 
+end

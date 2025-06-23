@@ -10,8 +10,8 @@ module Types
       context.schema.object_from_id(id, context)
     end
 
-    field :nodes, [Types::NodeType, null: true], null: true, description: "Fetches a list of objects given a list of IDs." do
-      argument :ids, [ID], required: true, description: "IDs of the objects."
+    field :nodes, [ Types::NodeType, null: true ], null: true, description: "Fetches a list of objects given a list of IDs." do
+      argument :ids, [ ID ], required: true, description: "IDs of the objects."
     end
 
     def nodes(ids:)
@@ -35,27 +35,27 @@ module Types
       Company.find_by(id: id)
     end
 
-    field :optionGrants, [Types::OptionGrantType], null: false
+    field :optionGrants, [ Types::OptionGrantType ], null: false
     def optionGrants
       OptionGrant.all
     end
 
-    field :vestingEvents, [Types::VestingEventType], null: false
+    field :vestingEvents, [ Types::VestingEventType ], null: false
     def vestingEvents
       VestingEvent.all
     end
 
-    field :kycDocuments, [Types::KycDocumentType], null: false
+    field :kycDocuments, [ Types::KycDocumentType ], null: false
     def kycDocuments
       KycDocument.all
     end
 
-    field :companies, [Types::CompanyType], null: false
+    field :companies, [ Types::CompanyType ], null: false
     def companies
       Company.all
     end
 
-    field :stakeholders, [Types::StakeholderType], null: false
+    field :stakeholders, [ Types::StakeholderType ], null: false
     def stakeholders
       Stakeholder.all
     end

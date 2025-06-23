@@ -75,8 +75,8 @@ gem "graphiql-rails", group: :development
 
 gem "rspec-rails", "~> 8.0"
 
-gem 'rack-cors'
+gem "rack-cors"
 
-gem 'apollo_upload_server', '2.1'
+gem "apollo_upload_server", "2.1"
 
-gem 'rtesseract'
+gem "rtesseract"

@@ -3,11 +3,11 @@ module Mutations
     argument :id, ID, required: true
 
     field :success, Boolean, null: false
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(id:)
       company = Company.find_by(id: id)
-      return { success: false, errors: ['Company not found'] } unless company
+      return { success: false, errors: [ "Company not found" ] } unless company
       if company.destroy
         { success: true, errors: [] }
       else
@@ -15,4 +15,4 @@ module Mutations
       end
     end
   end
-end 
+end

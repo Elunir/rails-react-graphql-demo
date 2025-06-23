@@ -14,4 +14,4 @@ RSpec.describe VestingEvent, type: :model do
     event = VestingEvent.new(option_grant: nil, vested_on: Date.today, shares: 10)
     expect(event).not_to be_valid
   end
-end 
+end

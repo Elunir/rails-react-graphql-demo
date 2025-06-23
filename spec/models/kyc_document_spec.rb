@@ -13,4 +13,4 @@ RSpec.describe KycDocument, type: :model do
     doc = KycDocument.new(stakeholder: nil, doc_type: 'passport', status: 'pending', metadata: { foo: 'bar' })
     expect(doc).not_to be_valid
   end
-end 
+end

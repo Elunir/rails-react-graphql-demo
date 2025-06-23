@@ -31,4 +31,4 @@ describe 'GraphQL createOptionGrant mutation', type: :request do
     expect(data['optionGrant']['priceCents']).to eq(1000)
     expect(data['errors']).to be_empty
   end
-end 
+end

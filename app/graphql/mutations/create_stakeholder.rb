@@ -5,7 +5,7 @@ module Mutations
     argument :email, String, required: true
 
     field :stakeholder, Types::StakeholderType, null: true
-    field :errors, [String], null: false
+    field :errors, [ String ], null: false
 
     def resolve(company_id:, name:, email:)
       stakeholder = Stakeholder.new(company_id: company_id, name: name, email: email)
@@ -16,4 +16,4 @@ module Mutations
       end
     end
   end
-end 
+end
