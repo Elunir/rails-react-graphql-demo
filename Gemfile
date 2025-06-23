@@ -77,6 +77,6 @@ gem "rspec-rails", "~> 8.0"
 
 gem 'rack-cors'
 
-gem 'apollo_upload_server', '2.1'
+gem 'apollo_upload_server', '2.1.6'
 
 gem 'rtesseract'
