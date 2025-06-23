@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  stakeholder: one
+  company: one
+  shares: 1
+  price_cents: 1
+  vested_shares: 1
+
+two:
+  stakeholder: two
+  company: two
+  shares: 1
+  price_cents: 1
+  vested_shares: 1

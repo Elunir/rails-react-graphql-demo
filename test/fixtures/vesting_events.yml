@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  option_grant: one
+  vested_on: 2025-06-23
+  shares: 1
+
+two:
+  option_grant: two
+  vested_on: 2025-06-23
+  shares: 1
